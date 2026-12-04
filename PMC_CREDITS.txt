@@ -1,0 +1,42 @@
+NPC skins from Planet Minecraft (planetminecraft.com), used for a private modpack.
+File -> who wears it -> skin page
+pmc_maelle -> Sister Maelle -> /skin/medieval-nun/
+pmc_corin -> Corin the Carpenter -> /skin/medieval-carpenter-2927136/
+pmc_rolf -> Rolf the Farmer -> /skin/medieval-peasant-2943943/
+pmc_ulric -> Ulric the Beggar -> /skin/the-beggar/
+pmc_guard_a -> city watch -> /skin/medieval-knight-2181114/
+pmc_guard_b -> city watch -> /skin/norman-knight-skin-pack---8-variations/
+pmc_guard_c -> city watch -> /skin/highland-soldier-4110815/
+pmc_percival -> Ser Percival Vane -> /skin/free-use-knightly-armour-massivelooks/
+pmc_folk_marrow -> Sister Marrow -> /skin/lotc-canonist-nun-wearing-the-colors-of-oren/
+pmc_hh_kettle -> Bertha Grubb -> /skin/medieval-bar-maiden/
+pmc_folk_gus -> Gus Butterworth -> /skin/innkeeper-2658230/
+pmc_folk_corwin -> Corwin Vale -> /skin/innkeeper-2074274/
+pmc_hh_herbs -> Hazel Mossbottom -> /skin/meadow-herbalist-fantasy-rpg-class-series/
+pmc_folk_nettle -> Mother Nettle -> /skin/the-herbalist-women-made-with-the-sspbl6w1-palette/
+pmc_folk_dorrie -> Dorrie Plum -> /skin/sage-amp-pink-cottage-herbalist/
+pmc_folk_agatha -> Agatha Crumb -> /skin/the-herbalist-oc-skin-ftu/
+pmc_folk_barnaby -> Barnaby Thistle -> /skin/travelling-herbalist/
+pmc_folk_widow -> Widow Hemlock -> /skin/witch-contest-skin/
+pmc_hh_brooms -> Old Twigg -> /skin/the-crafty-carver/
+pmc_hh_vesk -> Madame Vesk -> /skin/babushka/
+pmc_hh_wandmaker -> Ambrose Thistlewood -> /skin/old-wizardwarlock/
+pmc_hh_lantern -> Nell Nightjar -> /skin/the-black-witch--one-late-night-women-shes-so-scary/
+pmc_folk_isolde -> Isolde Fennick -> /skin/alchemist-2483235/
+pmc_hh_sweets -> Tilly Sugarplum -> /skin/young-witch--wip/
+pmc_hh_staves -> Rowan Ash -> /skin/young-wizard-1270815/
+pmc_hh_books -> Prudence Quire -> /skin/the-story-of-a-medieval-witch/
+pmc_hh_bones -> Big Meg Bristle -> /skin/butcher-6536051/
+pmc_folk_hob -> Hob Gristle -> /skin/medieval-butcher-1322847/
+pmc_folk_jed -> Jed Marrowfield -> /skin/medieval-farm-boy/
+pmc_folk_sal -> Old Sal -> /skin/kievan-rus-butcher-with-waist-cloth-rp-skin/
+pmc_folk_pennyworth -> Lady Pennyworth -> /skin/lotc-a-dress-for-a-little-lady/
+pmc_hh_robes -> Madame Thimble -> /skin/student-of-magic/
+pmc_folk_mungo -> Mungo Pike -> /skin/abraham-the-pirate-just-a-pirate-skin-arrg/
+pmc_folk_fergus -> Fergus Quill -> /skin/medieval-shirt-knight-sailor/
+pmc_folk_tobias -> Tobias Wick -> /skin/sailor-sid/
+pmc_hh_copper -> Cornelius Potts -> /skin/merchant-1675328/
+pmc_hh_curios -> Ozzie Odds -> /skin/medieval-merchant-4420831/
+pmc_hh_pets -> Pip Cinder -> /skin/merchant-2912908/
+pmc_folk_wendel -> Wendel Loom -> /skin/medieval-1924924/
+(Slim-armed skins were widened to the classic 4-pixel arms; old 64x32 skins were converted to 64x64.)
